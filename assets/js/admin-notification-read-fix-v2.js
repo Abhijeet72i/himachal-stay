@@ -1,0 +1,1 @@
+﻿// Disabled: notifications are now marked read one-by-one by admin-enhancements.js.

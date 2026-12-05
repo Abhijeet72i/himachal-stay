@@ -1,0 +1,23 @@
+.booking-shell .live-date-input {
+    z-index: 30 !important;
+    opacity: .01 !important;
+    pointer-events: auto !important;
+    touch-action: manipulation;
+    color-scheme: light;
+}
+
+.booking-shell .live-date-input::-webkit-calendar-picker-indicator {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.booking-shell .booking-field:has(> .live-date-input) > i,
+.booking-shell .booking-field:has(> .live-date-input) > span {
+    pointer-events: none;
+}

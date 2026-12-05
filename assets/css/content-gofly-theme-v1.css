@@ -1,0 +1,99 @@
+/* Shared GoFly colour language for the custom hotel and migrated blog pages. */
+:root {
+    --hs-gofly-blue: #1f83f8;
+    --hs-gofly-blue-dark: #0b6fdd;
+    --hs-gofly-yellow: #ffbd27;
+    --hs-gofly-ink: #111;
+    --hs-gofly-muted: #5d646b;
+}
+
+.hotel-hero::after {
+    background: linear-gradient(90deg, rgba(0,0,0,.86), rgba(0,0,0,.48), rgba(0,0,0,.12));
+}
+.hotel-hero-copy > span,
+.hotel-kicker {
+    color: var(--hs-gofly-yellow);
+}
+.hotel-primary,
+.hotel-search-card button,
+.hotel-card button,
+.hotel-modal form > button {
+    background: var(--hs-gofly-blue);
+}
+.hotel-primary:hover,
+.hotel-search-card button:hover,
+.hotel-card button:hover,
+.hotel-modal form > button:hover {
+    background: var(--hs-gofly-blue-dark);
+}
+.hotel-heading h2,
+.hotel-intro-copy h2,
+.hotel-card h3,
+.hotel-faq h2,
+.hotel-faq summary,
+.hotel-modal h2 {
+    color: var(--hs-gofly-ink);
+}
+.hotel-offer,
+.hotel-amenities i {
+    color: var(--hs-gofly-ink);
+    background: var(--hs-gofly-yellow);
+}
+.hotel-expect {
+    background: #111;
+}
+.hotel-rate strong,
+.hotel-trust strong {
+    color: var(--hs-gofly-blue);
+}
+.hotel-trust div {
+    background: #f1f0ff;
+}
+
+.gf-blog-hero::after {
+    background: linear-gradient(rgba(0,0,0,.46), rgba(0,0,0,.72));
+}
+.gf-blog-hero a,
+.gf-blog-meta i,
+.gf-blog-content a {
+    color: var(--hs-gofly-blue);
+}
+.gf-blog-content,
+.gf-blog-meta,
+.gf-side-card,
+.gf-categories a {
+    color: var(--hs-gofly-muted);
+}
+.gf-blog-content h2,
+.gf-blog-content h3,
+.gf-blog-content h4,
+.gf-blog-content > p:first-of-type:first-letter,
+.gf-side-card h3,
+.gf-related-head h2,
+.gf-related a {
+    color: var(--hs-gofly-ink);
+}
+.gf-blog-content blockquote {
+    border-left-color: var(--hs-gofly-blue);
+    color: var(--hs-gofly-ink);
+    background: #f1f0ff;
+}
+.gf-blog-search button {
+    background: var(--hs-gofly-blue);
+}
+.gf-blog-author {
+    color: #fff;
+    background: #111;
+}
+.gf-blog-cta {
+    color: var(--hs-gofly-ink);
+    background: var(--hs-gofly-yellow);
+}
+.gf-blog-cta a {
+    color: #fff;
+    background: var(--hs-gofly-blue);
+}
+.gf-blog-tags a {
+    color: var(--hs-gofly-blue);
+    background: #eef5ff;
+}

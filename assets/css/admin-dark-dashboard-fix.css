@@ -1,0 +1,122 @@
+/* Dark dashboard tables: match the clean, high-contrast lead inbox. */
+.admin-dark .operations-panel {
+    background: #1b2b21 !important;
+    border-color: #34483b !important;
+}
+
+.admin-dark .operations-panel .panel-head {
+    border-color: #34483b;
+}
+
+.admin-dark .operations-panel .table-wrap,
+.admin-dark .operations-panel table,
+.admin-dark .operations-panel thead,
+.admin-dark .operations-panel tbody {
+    background: #1b2b21 !important;
+}
+
+.admin-dark .operations-panel th {
+    background: #18271e !important;
+    color: #d8e6dc !important;
+    border-bottom: 1px solid #35493c !important;
+}
+
+.admin-dark .operations-panel td {
+    background: #1b2b21 !important;
+    color: #f2f7f3 !important;
+    border-bottom: 1px solid #314438 !important;
+}
+
+.admin-dark .operations-panel tbody tr:hover td {
+    background: #21352a !important;
+}
+
+.admin-dark .operations-panel td a,
+.admin-dark .operations-panel td a strong {
+    color: #ffffff !important;
+}
+
+.admin-dark .operations-panel td a:hover,
+.admin-dark .operations-panel .panel-head > a:hover {
+    color: #cdec57 !important;
+}
+
+.admin-dark .operations-panel td small {
+    color: #b6c8bc !important;
+}
+
+.admin-dark .operations-panel .service-pill {
+    display: inline-flex;
+    align-items: center;
+    min-height: 27px;
+    padding: 5px 10px;
+    background: #294536 !important;
+    border: 1px solid #3b5d49;
+    color: #dff2e5 !important;
+    border-radius: 999px;
+}
+
+.admin-dark .operations-panel .badge {
+    color: #e9f2ec !important;
+    background: #2a3d31 !important;
+    border-color: #3b5143 !important;
+}
+
+.admin-dark .operations-panel .badge.unpaid,
+.admin-dark .operations-panel .badge.pending,
+.admin-dark .operations-panel .badge.wait_for_approval {
+    color: #ffe39a !important;
+    background: #4a3c1d !important;
+    border-color: #665329 !important;
+}
+
+.admin-dark .operations-panel .badge.receipt_submitted,
+.admin-dark .operations-panel .badge.partial,
+.admin-dark .operations-panel .badge.deposit_paid {
+    color: #cfe1ff !important;
+    background: #263d55 !important;
+    border-color: #3b5874 !important;
+}
+
+.admin-dark .operations-panel .badge.online_paid,
+.admin-dark .operations-panel .badge.paid,
+.admin-dark .operations-panel .badge.approved,
+.admin-dark .operations-panel .badge.returned {
+    color: #91e6b1 !important;
+    background: #1f432e !important;
+    border-color: #2f6243 !important;
+}
+
+/* Booking and rental filter tabs: readable counters in night mode. */
+.admin-dark .order-tabs a {
+    background: #1b2b21 !important;
+    border-color: #3a5042 !important;
+    color: #bdcbc1 !important;
+}
+
+.admin-dark .order-tabs a:hover {
+    background: #24382c !important;
+    color: #ffffff !important;
+}
+
+.admin-dark .order-tabs a span {
+    min-width: 20px;
+    padding: 2px 6px;
+    background: #30463a !important;
+    color: #f4f8f5 !important;
+    border: 1px solid #465e50;
+    border-radius: 999px;
+    font-weight: 800;
+}
+
+.admin-dark .order-tabs a.active {
+    background: #31543d !important;
+    border-color: #4c765b !important;
+    color: #d7f47a !important;
+}
+
+.admin-dark .order-tabs a.active span {
+    background: #dff3e5 !important;
+    border-color: #dff3e5 !important;
+    color: #173b28 !important;
+}

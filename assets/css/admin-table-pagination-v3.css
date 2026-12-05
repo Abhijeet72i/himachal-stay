@@ -1,0 +1,112 @@
+.hs-page-hidden {
+    display: none !important;
+}
+
+.hs-table-pagination {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 16px;
+    margin: 12px 0 22px;
+    padding: 12px 14px;
+    border: 1px solid #dce4de;
+    border-radius: 12px;
+    background: #fff;
+    color: #52645a;
+    font-size: 13px;
+}
+
+.hs-page-size {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+}
+
+.hs-page-size select {
+    min-width: 66px;
+    padding: 7px 28px 7px 10px;
+    border: 1px solid #cfd9d2;
+    border-radius: 8px;
+    color: #172c21;
+    background: #fff;
+    font: inherit;
+}
+
+.hs-page-summary {
+    text-align: center;
+}
+
+.hs-page-buttons,
+.hs-page-numbers {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.hs-page-buttons button {
+    min-width: 34px;
+    min-height: 34px;
+    padding: 6px 10px;
+    border: 1px solid #d5ded8;
+    border-radius: 8px;
+    color: #1f6545;
+    background: #fff;
+    font-weight: 750;
+    cursor: pointer;
+}
+
+.hs-page-buttons button:hover:not(:disabled),
+.hs-page-buttons button.active {
+    border-color: #1f704c;
+    color: #fff;
+    background: #1f704c;
+}
+
+.hs-page-buttons button:disabled {
+    opacity: .42;
+    cursor: not-allowed;
+}
+
+.hs-page-ellipsis {
+    min-width: 18px;
+    text-align: center;
+}
+
+html[data-theme="dark"] .hs-table-pagination,
+body.dark-mode .hs-table-pagination {
+    border-color: #334c3e;
+    color: #c9d8cf;
+    background: #14251c;
+}
+
+html[data-theme="dark"] .hs-page-size select,
+html[data-theme="dark"] .hs-page-buttons button,
+body.dark-mode .hs-page-size select,
+body.dark-mode .hs-page-buttons button {
+    border-color: #3a5546;
+    color: #eef7f1;
+    background: #102017;
+}
+
+html[data-theme="dark"] .hs-page-buttons button:hover:not(:disabled),
+html[data-theme="dark"] .hs-page-buttons button.active,
+body.dark-mode .hs-page-buttons button:hover:not(:disabled),
+body.dark-mode .hs-page-buttons button.active {
+    border-color: #63b486;
+    color: #0d1b13;
+    background: #63b486;
+}
+
+@media (max-width: 760px) {
+    .hs-table-pagination {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .hs-page-buttons {
+        max-width: 100%;
+        overflow-x: auto;
+        padding-bottom: 3px;
+    }
+}

@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /control-center/
+Disallow: /app/
+Disallow: /database/
+Disallow: /storage/
+Disallow: /tests/
+Disallow: /api/
+
+Sitemap: https://himachalstay.in/sitemap.xml
+Sitemap: https://himachalstay.in/glossary-sitemap.xml

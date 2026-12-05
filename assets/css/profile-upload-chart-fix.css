@@ -1,0 +1,65 @@
+.profile-upload-field > span:first-child {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.profile-upload-box {
+    position: relative;
+    display: flex;
+    min-height: 92px;
+    padding: 18px;
+    border: 1.5px dashed #aabbb0;
+    border-radius: 12px;
+    background: #f7faf8;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.profile-upload-box:hover {
+    border-color: #1e704c;
+    background: #f0f7f3;
+}
+
+.profile-upload-box input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.profile-upload-box small,
+.profile-photo-note {
+    color: #6b7d72;
+}
+
+.profile-photo-note {
+    display: block;
+    margin: -6px 0 14px;
+    line-height: 1.45;
+}
+
+.earnings-chart-panel .chart-wrap canvas {
+    min-height: 320px;
+}
+
+body.admin-dark .profile-upload-box {
+    color: #f4f7f5;
+    border-color: #496052;
+    background: #16271d;
+}
+
+body.admin-dark .profile-upload-box:hover {
+    border-color: #77c99a;
+    background: #1a3022;
+}
+
+body.admin-dark .profile-upload-box small,
+body.admin-dark .profile-photo-note {
+    color: #afc4b7;
+}

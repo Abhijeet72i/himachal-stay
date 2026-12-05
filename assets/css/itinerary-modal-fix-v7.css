@@ -1,0 +1,22 @@
+.itinerary-modal {
+    isolation: isolate;
+}
+
+.itinerary-modal .modal-backdrop {
+    z-index: 0 !important;
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+.itinerary-modal > section {
+    z-index: 2 !important;
+    opacity: 1 !important;
+    filter: none !important;
+    transform: none !important;
+}
+
+.itinerary-modal > section *,
+.itinerary-modal form {
+    opacity: 1 !important;
+    filter: none !important;
+}

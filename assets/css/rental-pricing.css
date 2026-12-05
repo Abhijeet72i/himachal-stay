@@ -1,0 +1,54 @@
+.public-rental-price-card {
+    display: grid;
+    gap: 10px;
+    margin: 4px 0 18px;
+    padding: 18px;
+    border: 1px solid #d7e4da;
+    border-radius: 14px;
+    background: #f5f9f6;
+}
+
+.public-rental-price-card > div {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #dfe9e1;
+}
+
+.public-rental-price-card p {
+    margin: 3px 0;
+    color: #385244;
+    line-height: 1.55;
+}
+
+.advance-booking-button {
+    margin-right: 8px;
+    background: #e4f45f !important;
+    color: #173c29 !important;
+}
+
+.admin-rental-price-summary {
+    display: grid;
+    gap: 5px;
+    margin: 3px 0 14px;
+    padding: 14px 16px;
+    border: 1px solid #cfe0d3;
+    border-radius: 11px;
+    background: #eef6f0;
+    color: #244b34;
+}
+
+.admin-rental-price-summary span {
+    color: #587064;
+    font-size: 12px;
+}
+
+.admin-dark .admin-rental-price-summary {
+    background: #20382a;
+    border-color: #3f5c49;
+    color: #dff2e5;
+}
+
+.admin-dark .admin-rental-price-summary span {
+    color: #b6c9bc;
+}

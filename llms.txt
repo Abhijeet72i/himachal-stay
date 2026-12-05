@@ -1,0 +1,28 @@
+# Himachal Stay
+
+> Himachal Stay is a Himachal Pradesh travel agency providing tour packages, taxi booking, partner-hotel enquiries, custom itineraries and outdoor accessory rentals.
+
+## Primary services
+
+- [Himachal tour packages](https://himachalstay.in/tour-category.php?cat=all-tour-packages)
+- [Taxi booking](https://himachalstay.in/tour-category.php?cat=taxi-booking)
+- [Custom Himachal itinerary](https://himachalstay.in/custom-himachal-itinerary)
+- [Destinations](https://himachalstay.in/destinations.php)
+
+## Travel resources
+
+- [Travel blog](https://himachalstay.in/blog.php)
+- [Web stories](https://himachalstay.in/web-stories.php)
+- [Travel glossary](https://himachalstay.in/glossary/)
+
+## Business information
+
+- Business: Himachal Stay
+- Type: Travel agency
+- Service area: Himachal Pradesh, India
+- Email: info@himachalstay.in
+- Phone and WhatsApp: +91 9816075319
+- [Contact](https://himachalstay.in/contact.php)
+- [About](https://himachalstay.in/about.php)
+
+Prices shown on the website are starting estimates. Final prices depend on travel dates, availability, route, group size, selected vehicle or hotel, permits and confirmed inclusions.

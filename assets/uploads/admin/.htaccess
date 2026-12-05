@@ -1,0 +1,6 @@
+Options -Indexes
+RemoveHandler .php .phtml .phar .cgi .pl .asp .aspx .jsp
+
+<FilesMatch "\.(php|phtml|phar|cgi|pl|asp|aspx|jsp)$">
+    Require all denied
+</FilesMatch>

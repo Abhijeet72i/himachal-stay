@@ -1,0 +1,17 @@
+#itineraryGeneratorForm .destination-picks label span {
+    min-height: 64px;
+}
+
+#itineraryGeneratorForm .destination-start-price {
+    display: block;
+    width: 100%;
+    margin-top: 4px;
+    color: #517063;
+    font-size: 10px;
+    font-weight: 650;
+}
+
+#itineraryGeneratorForm .destination-picks input:checked + span .destination-start-price {
+    color: inherit;
+    opacity: .82;
+}

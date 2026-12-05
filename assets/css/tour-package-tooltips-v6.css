@@ -1,0 +1,3 @@
+.exact-package:has(.related-package-details) {
+    overflow: visible;
+}

@@ -1,0 +1,5 @@
+2026/07/05-13:37:30.906 5c30 Creating DB C:\xampp\htdocs\storage\edge-taxi-v5\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/07/05-13:37:30.912 5c30 Reusing MANIFEST C:\xampp\htdocs\storage\edge-taxi-v5\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/07/05-13:37:32.932 5598 Level-0 table #5: started
+2026/07/05-13:37:32.936 5598 Level-0 table #5: 682901 bytes OK
+2026/07/05-13:37:32.937 5598 Delete type=0 #3

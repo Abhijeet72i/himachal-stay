@@ -1,0 +1,4 @@
+# Himachal Stay AI information
+
+The canonical AI-readable website summary is available at:
+https://himachalstay.in/llms.txt

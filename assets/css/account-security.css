@@ -1,0 +1,82 @@
+.auth-brand img,
+.admin-logo > img {
+    width: 54px;
+    height: 54px;
+    object-fit: contain;
+    border-radius: 10px;
+    background: #fff;
+    padding: 4px;
+}
+
+.auth-brand img {
+    width: 72px;
+    height: 58px;
+}
+
+.forgot-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #1d6b48;
+    font-weight: 750;
+}
+
+.sidebar-user .change-password-link {
+    margin-top: 5px;
+}
+
+.password-panel {
+    max-width: 620px;
+}
+
+.password-panel form {
+    display: grid;
+    gap: 15px;
+}
+
+.password-panel label {
+    display: grid;
+    gap: 6px;
+    font-weight: 700;
+}
+
+.password-panel input {
+    padding: 12px;
+}
+
+.receipt-customer-with-avatar {
+    display: grid !important;
+    grid-template-columns: 54px 1fr;
+    column-gap: 13px;
+    align-items: center;
+}
+
+.receipt-customer-with-avatar > small {
+    grid-column: 1 / -1;
+}
+
+.receipt-customer-avatar {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #d8ef69;
+    grid-row: 2 / span 2;
+}
+
+.payment-submission-card {
+    margin-top: 14px;
+    padding: 13px;
+    border: 1px solid #d6e1d9;
+    border-radius: 10px;
+    background: #f2f7f3;
+}
+
+.payment-submission-card strong,
+.payment-submission-card span {
+    display: block;
+}
+
+.admin-dark .payment-submission-card {
+    background: #20352a;
+    border-color: #3c5646;
+}

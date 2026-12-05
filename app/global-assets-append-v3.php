@@ -1,0 +1,28 @@
+<?php
+declare(strict_types=1);
+$script=str_replace('\\','/',(string)($_SERVER['SCRIPT_FILENAME']??''));
+$uri=(string)($_SERVER['REQUEST_URI']??'');
+if(PHP_SAPI==='cli')return;
+
+if(str_contains($script,'/api/lead.php')){
+    require_once __DIR__.'/bootstrap.php';
+    require_once __DIR__.'/lead-email-workflow.php';
+    hs_process_recent_lead_email();
+    return;
+}
+if(str_contains($script,'/api/')||str_contains($script,'/app/')||str_contains($uri,'/api/'))return;
+
+if(str_contains($script,'/control-center/')||str_contains($uri,'/control-center/')){
+    $isReceipt=(str_contains($script,'/orders.php')||str_contains($script,'/rental-orders.php')||str_contains($script,'/transaction-receipt.php'))&&(isset($_GET['view'])||isset($_GET['id']));
+    ?>
+<link rel="stylesheet" href="/assets/css/admin-enhancements.css?v=20260704-01">
+<script src="/assets/js/admin-enhancements.js?v=20260704-01"></script>
+<?php if($isReceipt):?>
+<link rel="stylesheet" href="/assets/css/advance-payment-options.css?v=20260704-01">
+<script src="/assets/js/advance-payment-options.js?v=20260704-01"></script>
+<?php endif;return;}
+?>
+<link rel="stylesheet" href="/assets/css/search-booking-integration.css?v=20260703-01">
+<link rel="stylesheet" href="/assets/css/universal-lead-forms.css?v=20260704-01">
+<script src="/assets/js/search-booking-integration.js?v=20260703-01"></script>
+<script src="/assets/js/universal-lead-forms.js?v=20260704-01"></script>

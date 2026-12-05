@@ -1,0 +1,5 @@
+2026/07/05-22:20:58.595 2acc Creating DB C:\xampp\htdocs\storage\edge-hotel-v1\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/07/05-22:20:58.623 2acc Reusing MANIFEST C:\xampp\htdocs\storage\edge-hotel-v1\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/07/05-22:20:59.242 4bf8 Level-0 table #5: started
+2026/07/05-22:20:59.247 4bf8 Level-0 table #5: 682901 bytes OK
+2026/07/05-22:20:59.249 4bf8 Delete type=0 #3

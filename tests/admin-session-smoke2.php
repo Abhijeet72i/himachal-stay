@@ -1,0 +1,10 @@
+<?php
+declare(strict_types=1);
+if(PHP_SAPI!=='cli')exit(1);
+session_save_path('C:/xampp/tmp');
+session_name('hs_admin_session');
+session_id('codexuicheck704');
+session_start();
+if(($argv[1]??'create')==='destroy'){session_destroy();exit;}
+$_SESSION['hs_admin_id']=1;
+session_write_close();

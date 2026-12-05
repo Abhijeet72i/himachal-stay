@@ -1,0 +1,13 @@
+.admin-dark .order-number,
+.admin-dark .order-name,
+.admin-dark .order-table td>a,
+.admin-dark .order-table td a[href^="mailto:"],
+.admin-dark .table-wrap td>a,
+.admin-dark .table-wrap td a[href^="mailto:"]{color:#f5f8f6!important}
+.admin-dark .order-table td>a:hover,
+.admin-dark .order-table td a[href^="mailto:"]:hover,
+.admin-dark .table-wrap td>a:hover,
+.admin-dark .table-wrap td a[href^="mailto:"]:hover{color:#cdec57!important}
+.admin-dark .order-table td small,
+.admin-dark .table-wrap td small{color:#a9b6ad!important}
+.admin-dark .order-actions a{color:#fff!important}

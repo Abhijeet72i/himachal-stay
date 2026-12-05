@@ -1,0 +1,32 @@
+Options -MultiViews
+php_value auto_prepend_file "control-center/admin-router-v59.php"
+php_value auto_append_file  "app/global-assets-append-v35.php"
+RewriteEngine On
+RewriteBase /
+
+# Keep real files and directories untouched.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Public clean URLs used by the navigation and footer.
+RewriteRule ^$ index.php [L,QSA]
+RewriteRule ^home/?$ home.php [L,QSA]
+RewriteRule ^about-us/?$ about.php [L,QSA]
+RewriteRule ^about/?$ about.php [L,QSA]
+RewriteRule ^contact-us/?$ contact.php [L,QSA]
+RewriteRule ^contact/?$ contact.php [L,QSA]
+RewriteRule ^travel-blogs/?$ blog.php [L,QSA]
+RewriteRule ^blog/?$ blog.php [L,QSA]
+RewriteRule ^glossary/?$ glossary.php [L,QSA]
+RewriteRule ^web-stories/?$ web-stories.php [L,QSA]
+RewriteRule ^tours/?$ tours.php [L,QSA]
+RewriteRule ^tour-packages/?$ tours.php [L,QSA]
+RewriteRule ^destinations/?$ destinations.php [L,QSA]
+
+# Detail page aliases.
+RewriteRule ^destination/([^/]+)/?$ destination-details.php?destination=$1 [L,QSA]
+RewriteRule ^tour/([^/]+)/?$ tour-details.php?tour=$1 [L,QSA]
+RewriteRule ^blog/([^/]+)/?$ blog-details.php?post=$1 [L,QSA]
+
+ErrorDocument 404 /404.php
