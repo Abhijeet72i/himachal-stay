@@ -81,7 +81,7 @@ $glossaryCss = $projectBasePath . '/assets/css/glossary.css?v=20261205-02';
                                 <a
                                     class="glossary-card <?= $cardIndex % 5 === 0 ? 'is-featured' : '' ?>"
                                     id="<?= htmlspecialchars($post['slug'], ENT_QUOTES, 'UTF-8') ?>"
-                                    href="<?= htmlspecialchars($projectBasePath . '/glossary/' . rawurlencode($post['slug']) . '/', ENT_QUOTES, 'UTF-8') ?>"
+                                    href="<?= htmlspecialchars($projectBasePath . '/glossary-detail-v4.php?term=' . rawurlencode($post['slug']), ENT_QUOTES, 'UTF-8') ?>"
                                 >
                                     <span class="glossary-card__arrow" aria-hidden="true">↗</span>
                                     <h3><?= htmlspecialchars($post['title'], ENT_QUOTES, 'UTF-8') ?></h3>
