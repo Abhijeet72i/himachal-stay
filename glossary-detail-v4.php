@@ -43,7 +43,7 @@ $glossaryDetailCss = $projectBasePath . '/assets/css/glossary-detail-v4.css?v=20
     <header class="glossary-detail-hero">
         <div class="container">
             <nav aria-label="Breadcrumb">
-                <a href="<?= htmlspecialchars($projectBasePath . '/glossary/', ENT_QUOTES, 'UTF-8') ?>">Travel Glossary</a>
+                <a href="<?= htmlspecialchars($projectBasePath . '/glossary.php', ENT_QUOTES, 'UTF-8') ?>">Travel Glossary</a>
                 <span>›</span>
                 <span><?= htmlspecialchars($post['title'], ENT_QUOTES, 'UTF-8') ?></span>
             </nav>
@@ -72,7 +72,7 @@ $glossaryDetailCss = $projectBasePath . '/assets/css/glossary-detail-v4.css?v=20
                         <h2>Related glossary terms</h2>
                         <div>
                             <?php foreach ($related as $item): ?>
-                                <a href="<?= htmlspecialchars($projectBasePath . '/glossary/' . rawurlencode($item['slug']) . '/', ENT_QUOTES, 'UTF-8') ?>">
+                                <a href="<?= htmlspecialchars($projectBasePath . '/glossary.php' . rawurlencode($item['slug']) . '/', ENT_QUOTES, 'UTF-8') ?>">
                                     <strong><?= htmlspecialchars($item['title'], ENT_QUOTES, 'UTF-8') ?></strong>
                                     <span><?= htmlspecialchars($item['excerpt'], ENT_QUOTES, 'UTF-8') ?></span>
                                 </a>
@@ -89,7 +89,7 @@ $glossaryDetailCss = $projectBasePath . '/assets/css/glossary-detail-v4.css?v=20
                     <span>Local Himachal travel planning</span>
                 </div>
 
-                <a href="<?= htmlspecialchars($projectBasePath . '/glossary/', ENT_QUOTES, 'UTF-8') ?>">← Browse all glossary terms</a>
+                <a href="<?= htmlspecialchars($projectBasePath . '/glossary.php', ENT_QUOTES, 'UTF-8') ?>">← Browse all glossary terms</a>
                 <a href="<?= htmlspecialchars($projectBasePath . '/tours.php', ENT_QUOTES, 'UTF-8') ?>">Explore tour packages</a>
                 <a href="tel:+919816075319">Call +91 9816075319</a>
             </aside>
