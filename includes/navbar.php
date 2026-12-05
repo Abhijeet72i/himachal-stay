@@ -485,7 +485,7 @@ if (!function_exists('hs_destination_link')) {
         <a href="tour-category.php?cat=taxi-booking">Taxi</a>
         <a href="about.php">About Us</a>
         <a href="blog.php">Travel Blogs</a>
-        <a href="https://himachalstay.in/glossary/">Travel Glossary</a>
+        <a href="glossary.php">Travel Glossary</a>
         <a href="web-stories.php">Web Stories</a>
         <a href="contact.php">Contact</a>
     </div>
